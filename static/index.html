@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScoutAi - Football Analysis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-person-running"></i>
+                </div>
+                <h1>ScoutAi</h1>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn"><i class="fa-solid fa-bell"></i></button>
+                <button class="icon-btn"><i class="fa-solid fa-user"></i></button>
+            </div>
+        </header>
+
+        <main class="chat-container" id="chat-container">
+            <div class="message system-message">
+                <div class="avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="content">
+                    <p>Welcome to ScoutAi! Upload your training video for analysis or ask me anything about football training.</p>
+                </div>
+            </div>
+            <!-- Messages will be added here dynamically -->
+        </main>
+
+        <footer class="input-area">
+            <div class="input-wrapper">
+                <button id="upload-btn" class="action-btn" title="Upload Video">
+                    <i class="fa-solid fa-paperclip"></i>
+                </button>
+                <input type="file" id="video-upload" accept="video/*" hidden>
+                <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+                <button id="send-btn" class="send-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

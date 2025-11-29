@@ -1,0 +1,36 @@
+# Project Proposal: ScoutAi - AI-Powered Football Training Assistant
+
+## 1. Introduction
+ScoutAi is an innovative intelligent chatbot designed to assist football players in improving their performance through advanced video analysis and personalized feedback. By leveraging Computer Vision and Large Language Models (LLMs), ScoutAi acts as a virtual football coach, providing professional-grade technical analysis accessible to everyone.
+
+## 2. Problem Statement
+Professional football coaching is expensive and often inaccessible to amateur players. Many aspiring athletes lack immediate, technical feedback on their training drills, leading to the development of bad habits or slower progress. Existing solutions are either too generic or require expensive hardware.
+
+## 3. Solution
+ScoutAi provides a user-friendly web interface where players can upload videos of their training sessions. The system analyzes the player's movements using pose estimation technology and generates detailed, constructive feedback in the persona of an experienced Egyptian football coach ("Captain").
+
+## 4. Key Features
+- **Video Motion Analysis**: Uses YOLOv8-Pose to detect and track key body joints (shoulders, elbows, hips, knees, ankles) to evaluate form and technique.
+- **AI Coach Persona**: Delivers feedback in Egyptian Arabic slang, adopting a motivating and authoritative "Captain" persona to make the interaction natural and engaging.
+- **Detailed Technical Feedback**:
+    - Identifies specific errors (e.g., poor balance, incorrect knee angles).
+    - Explains the root causes of these errors.
+    - Provides actionable tips for improvement.
+    - Describes the correct execution of the movement.
+- **Visual Feedback**: Returns the processed video with pose estimation overlays so players can see exactly what the AI is analyzing.
+- **Interactive Chat**: Allows users to ask follow-up questions and discuss football training topics with the AI assistant, which retains conversation history.
+
+## 5. Technical Stack
+- **Backend**: FastAPI (Python) for high-performance API handling.
+- **AI/ML**:
+    - **Computer Vision**: Ultralytics YOLOv8 (Pose Estimation).
+    - **LLM**: Ollama (Llama 3) for natural language generation and reasoning.
+    - **Orchestration**: LangChain for managing LLM interactions and chat memory.
+- **Frontend**: HTML5, CSS3, and Vanilla JavaScript for a responsive and clean user interface.
+- **Database/Memory**: In-memory session history (ChatChatMessageHistory) for maintaining conversation context.
+
+## 6. Future Scope
+- **User Accounts**: Save progress and history for individual users.
+- **Drill Library**: Compare user performance against a database of professional standard drills.
+- **Mobile App**: Develop a native mobile application for easier on-field usage.
+- **Multi-Language Support**: Expand the coach persona to other languages and dialects.
